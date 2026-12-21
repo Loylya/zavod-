@@ -1,4 +1,3 @@
-/* Заводь — утверждённые макеты Figma, пять адаптивных сеток */
 @font-face { font-family: Inter; src: url("assets/fonts/Inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 :root { --ink:#103330; --accent:#88B1A5; --soft:#C6DED7; --cream:#FDFDF5; }
 *,*::before,*::after { box-sizing:border-box; }
